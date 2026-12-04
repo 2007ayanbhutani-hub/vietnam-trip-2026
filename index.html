@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanoi and Hoi An Family Trip, 24 to 31 Dec 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&display=swap">
+<style>
+html,body{margin:0;background:#0b1f1c}
+body{padding:12px 0 24px}
+.hint{color:#BFD0C8;font:14px/1.4 Rubik,Arial,sans-serif;text-align:center;margin:4px 12px 12px}
+.frame{position:relative;width:min(100vw,1200px);margin:0 auto 14px;aspect-ratio:16/9;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.stage{position:absolute;top:0;left:0;width:1920px;height:1080px;transform-origin:0 0}
+.stage section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden}
+*,*::before,*::after{animation:none!important}
+section{padding:128px;background:#F6F1E7;color:#1E3A34;font-family:'Rubik',Arial,sans-serif;font-weight:300;display:flex;flex-direction:column}
+section.dark{background:#0F2E2A;color:#E8E1D0}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;color:#0F2E2A}
+section.dark h1,section.dark h2,section.dark h3{color:#F6F1E7}
+h1{font-size:120px;line-height:1.02}
+h2{font-size:72px;line-height:1.05}
+h3{font-size:44px;line-height:1.1}
+p{font-size:28px;line-height:1.4;margin:0}
+.eyebrow{font-family:'Rubik',Arial,sans-serif;font-size:24px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#B5482F;margin-bottom:24px}
+section.dark .eyebrow{color:#E0A94A}
+.lead{font-size:32px;color:#4A5B55;margin-top:28px;width:1300px}
+section.dark .lead{color:#BFD0C8}
+.cover{justify-content:flex-end}
+.cover .meta{display:flex;gap:64px;margin-top:56px}
+.cover .meta p{font-size:28px;color:#BFD0C8}
+.cover .meta b{display:block;font-weight:500;color:#F6F1E7;font-size:32px}
+.flights{display:flex;gap:32px;margin-top:48px}
+.flight{flex:1;background:#EDE5D3;padding:36px 40px;border-left:6px solid #B5482F}
+.flight h3{font-size:44px}
+.flight p{font-size:26px;color:#4A5B55;margin-top:8px}
+.nights{display:flex;margin-top:40px}
+.night{flex:1;padding:28px 24px;border:2px solid #CFC4AC}
+.night+.night{border-left:none}
+.night .d{font-size:24px;font-weight:500;color:#B5482F}
+.night .w{font-size:26px;color:#1E3A34;margin-top:10px;line-height:1.3}
+.night.cruise{background:#DDE7E2}
+.cards{display:flex;gap:32px;margin-top:56px;flex:1}
+.card{flex:1;background:#F6F1E7;padding:44px 40px;display:flex;flex-direction:column;gap:18px}
+section.dark .card h3{color:#0F2E2A}
+.card .tag{font-size:24px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:#B5482F}
+.card p{font-size:26px;color:#3D4F49;line-height:1.4}
+.card .alt{font-size:24px;color:#6A5F48;margin-top:auto;border-top:2px solid #CFC4AC;padding-top:16px}
+.days{display:flex;flex-direction:column;margin-top:48px}
+.day{display:flex;gap:48px;padding:28px 0;border-top:2px solid #CFC4AC}
+.day:last-child{border-bottom:2px solid #CFC4AC}
+.day .when{width:260px;flex-shrink:0}
+.day .when h3{font-size:44px}
+.day .when p{font-size:24px;color:#B5482F;font-weight:500;margin-top:4px}
+.day .what p{font-size:27px;color:#2F4640;line-height:1.45}
+.day .what .stay{font-size:24px;color:#6A5F48;margin-top:10px}
+.stats{display:flex;gap:32px;margin-top:56px}
+.stat{flex:1;border-top:4px solid #E0A94A;padding-top:24px}
+.stat .n{font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;font-weight:600;color:#F6F1E7;line-height:1}
+.stat p{font-size:26px;color:#BFD0C8;margin-top:12px}
+.pack{display:flex;gap:48px;margin-top:64px}
+.pack div{flex:1}
+.pack h3{font-size:36px}
+.pack p{font-size:26px;color:#BFD0C8;margin-top:10px}
+.steps{display:flex;flex-direction:column;margin-top:48px}
+.step{display:flex;gap:40px;align-items:baseline;padding:26px 0;border-top:2px solid #CFC4AC}
+.step .num{font-family:'Cormorant Garamond',Georgia,serif;font-size:56px;font-weight:600;color:#B5482F;width:60px}
+.step p{font-size:28px;color:#2F4640}
+.step b{font-weight:500;color:#0F2E2A}
+.maprow{display:flex;gap:48px;margin-top:40px;align-items:flex-start}
+.mapsvg{flex-shrink:0}
+.maplist{display:flex;flex-direction:column;width:556px}
+.maplist div{padding:22px 0;border-top:2px solid #CFC4AC}
+.maplist .d{font-size:28px;font-weight:500;color:#0F2E2A}
+.maplist p{font-size:24px;color:#4A5B55}
+.places{display:flex;gap:32px;margin-top:48px}
+.place{flex:1;background:#F6F1E7;padding:28px;display:flex;flex-direction:column;gap:12px}
+section.dark .place h3{color:#0F2E2A;font-size:40px;margin-top:8px}
+.place p{font-size:24px;color:#3D4F49;line-height:1.35}
+.place b{font-weight:500;color:#B5482F}
+.srcgrid{display:flex;gap:80px;margin-top:40px}
+.srcgrid>div{flex:1}
+.srcgrid h3{font-size:36px;margin-bottom:12px}
+.srcgrid h3.gap{margin-top:28px}
+.srcgrid p{font-size:24px;color:#4A5B55;margin-bottom:8px}
+.srcgrid a{color:#B5482F}
+.note{font-size:24px;color:#6A5F48;margin-top:auto}
+.cover .bleed{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.cover .shade{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(180deg,rgba(15,46,42,0.15) 0%,rgba(15,46,42,0.55) 45%,rgba(15,46,42,0.92) 100%)}
+.cover .photocredit{position:absolute;right:64px;top:48px;width:800px;text-align:right;font-size:24px;color:#E8E1D0;opacity:0.85}
+.place img{width:336px;height:170px;object-fit:cover}
+.credit{font-size:24px;color:#8A7F68}
+section.split{padding:96px 128px 96px 896px}
+.split .sideimg{position:absolute;left:0;top:0;width:800px;height:1080px;object-fit:cover}
+.split .sidecredit{position:absolute;left:32px;bottom:32px;width:736px;font-size:24px;color:#F6F1E7}
+.splitbody{display:flex;flex-direction:column}
+.todo{display:flex;flex-direction:column;margin-top:28px}
+.todo .item{display:flex;gap:28px;padding:16px 0;border-top:2px solid #CFC4AC}
+.todo .n{font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;color:#B5482F;width:64px;flex-shrink:0;line-height:1}
+.todo h3{font-size:34px}
+.todo .item p:not(.n){font-size:24px;color:#4A5B55;margin-top:4px;line-height:1.35}
+.tip{font-size:24px;color:#0F2E2A;background:#EDE5D3;padding:18px 24px;margin-top:20px;border-left:6px solid #E0A94A}
+.card .big{font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;color:#B5482F;line-height:1.1}
+.cover>*:not(.bleed):not(.shade):not(.photocredit){position:relative}
+</style></head><body>
+<p class="hint">Bhutani family · Vietnam 24–31 Dec 2026 · scroll down · turn the phone sideways for bigger slides</p>
+<div class="frame"><div class="stage"><section id="cover" class="dark cover">
+<img class="bleed" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hoi_An%2C_Part_I_-_HoiAn10227.jpg/1280px-Hoi_An%2C_Part_I_-_HoiAn10227.jpg" alt="Colourful boats moored in front of yellow shophouses in Hoi An Old Town" width="1920" height="1080">
+<div class="shade"></div>
+<p class="photocredit">Photo: lumoplank, CC0 · Wikimedia Commons</p>
+<p class="eyebrow">Bhutani family · Winter 2026</p>
+<h1>Hanoi &amp; Hoi An</h1>
+<p class="lead">A relaxed seven nights: Christmas Eve in Hanoi, Christmas and three slow days in Hoi An with Ba Na Hills’ mountain coaster, then back to Hanoi for Ninh Binh and the Old Quarter.</p>
+<div class="meta">
+<p><b>24–31 December</b>Thursday to Thursday</p>
+<p><b>Etihad Business</b>EY 430 out · EY 433 back</p>
+<p><b>4 travellers</b>Aditi, Nitin, Ayan, Ayra</p>
+</div>
+<aside>Flights land Hanoi 18:10 on 24 Dec and leave 08:15 on 31 Dec.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="glance">
+<p class="eyebrow">At a glance</p>
+<h2>Seven nights, two bases</h2>
+<div class="flights">
+<div class="flight"><h3>EY 430 · Thu 24 Dec</h3><p>Abu Dhabi 08:50 → Hanoi 18:10 · 6h 20m non-stop, Boeing 787-9</p></div>
+<div class="flight"><h3>EY 433 · Thu 31 Dec</h3><p>Hanoi 08:15 → Abu Dhabi 12:40 · 7h 25m non-stop, Boeing 787-9</p></div>
+</div>
+<div class="nights">
+<div class="night"><p class="d">24 Dec</p><p class="w">Hanoi · l’Opera MGallery</p></div>
+<div class="night cruise"><p class="d">25 Dec</p><p class="w">Hoi An · Anantara</p></div>
+<div class="night cruise"><p class="d">26 Dec</p><p class="w">Hoi An · Anantara</p></div>
+<div class="night cruise"><p class="d">27 Dec</p><p class="w">Hoi An · Anantara</p></div>
+<div class="night"><p class="d">28 Dec</p><p class="w">Hanoi · l’Opera MGallery</p></div>
+<div class="night"><p class="d">29 Dec</p><p class="w">Hanoi · l’Opera MGallery</p></div>
+<div class="night"><p class="d">30 Dec</p><p class="w">Hanoi · l’Opera MGallery</p></div>
+</div>
+<aside>Relaxed pace: one night in Hanoi on arrival, a late-morning flight to Da Nang on Christmas Day, three nights at a riverside resort by Hoi An Old Town, then Ba Na Hills’ coaster on the way to the airport and an evening flight back to Hanoi on the 28th, a slow Hanoi day on the 29th and Ninh Binh on the 30th.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="map">
+<p class="eyebrow">Where everything is</p>
+<h2>The route on one map</h2>
+<div class="maprow">
+<svg class="mapsvg" width="526" height="620" viewBox="0 40 760 896" aria-label="Simplified map of Vietnam with Hanoi, Ninh Binh and Hoi An">
+<rect x="0" y="40" width="760" height="896" fill="#E2DCCD"/>
+<path d="M 634 250 L 546 310 L 502 327 L 447 415 L 414 459 L 392 558 L 491 690 L 601 800 L 667 850 L 710 936 L 760 936 L 760 230 Z" fill="#CFE0DA"/>
+<path d="M 20 60 L 640 60 L 634 250 L 546 310 L 502 327 L 447 415 L 414 459 L 392 558 L 491 690 L 601 800 L 667 850 L 710 936 L 600 936 L 560 850 L 425 745 L 260 580 L 205 470 L 150 360 L 20 250 Z" fill="#F3ECDC" stroke="#C9BB98" stroke-width="3"/>
+<text x="455" y="600" font-family="Rubik, Arial, sans-serif" font-size="30" fill="#5E8378" font-style="italic">South</text><text x="455" y="636" font-family="Rubik, Arial, sans-serif" font-size="30" fill="#5E8378" font-style="italic">China Sea</text><text x="650" y="160" font-family="Rubik, Arial, sans-serif" font-size="34" fill="#8A7F68" font-style="italic">China</text>
+<text x="60" y="700" font-family="Rubik, Arial, sans-serif" font-size="34" fill="#8A7F68" font-style="italic">Laos</text>
+<g fill="none" stroke-linecap="round">
+<path d="M 408 302 L 422 388" stroke="#6A5F48" stroke-width="7"/>
+<path d="M 408 302 C 600 420, 700 650, 681 868" stroke="#2F6FA3" stroke-width="6" stroke-dasharray="20 14"/>
+</g>
+<g font-family="Rubik, Arial, sans-serif" font-weight="600">
+<circle cx="408" cy="302" r="26" fill="#0F2E2A"/><text x="408" y="314" font-size="32" fill="#F6F1E7" text-anchor="middle">1</text>
+<text x="446" y="300" font-size="46" fill="#0F2E2A">Hanoi</text>
+<circle cx="422" cy="388" r="22" fill="#6A5F48"/><text x="422" y="399" font-size="28" fill="#F6F1E7" text-anchor="middle">2</text>
+<text x="458" y="400" font-size="42" fill="#0F2E2A">Ninh Binh</text>
+<circle cx="681" cy="868" r="26" fill="#2F6FA3"/><text x="681" y="880" font-size="32" fill="#F6F1E7" text-anchor="middle">3</text>
+<text x="470" y="880" font-size="46" fill="#0F2E2A">Hoi An</text>
+<text x="640" y="500" font-size="44" fill="#2F6FA3">✈</text>
+</g>
+</svg>
+<div class="maplist" style="width:1090px">
+<div><p class="d">1 · Hanoi — 24 Dec and 28–30 Dec</p><p>Start and end · Noi Bai airport 27 km, ~45 min</p></div>
+<div><p class="d">2 · Ninh Binh — day trip, Wed 30 Dec</p><p>~95 km south of Hanoi · 1.5–2 h each way by car</p></div>
+<div><p class="d">3 · Hoi An — 25–27 Dec</p><p>Fly Hanoi → Da Nang (~1h20), then 30–40 min by car</p></div>
+<div><p class="d">Ba Na Hills (mountain coaster) — Mon 28</p><p>45–55 km from Hoi An; 25–30 km to Da Nang airport</p></div>
+</div>
+</div>
+<aside>Simplified map, not to scale. Solid lines are drives; the dashed blue line is the flight.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="places" class="dark">
+<p class="eyebrow">The places</p>
+<h2>How far, and the weather</h2>
+<div class="places">
+<div class="place">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Th%C3%AA_H%C3%BAc_Bridge_to_Ng%E1%BB%8Dc_S%C6%A1n_Temple_10-03-2025.jpg/1280px-Th%C3%AA_H%C3%BAc_Bridge_to_Ng%E1%BB%8Dc_S%C6%A1n_Temple_10-03-2025.jpg" alt="The Huc Bridge leading to Ngoc Son Temple on Hoan Kiem Lake, Hanoi" width="336" height="170">
+<h3>Hanoi</h3>
+<p><b>Where:</b> start and end · airport 27 km</p>
+<p><b>Weather:</b> ~20°C days, ~14°C nights, dry</p>
+<p class="credit">Photo: JakobHosp, CC BY 4.0</p>
+</div>
+<div class="place">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tour_boats_at_Trang_An_Landscape_Complex%2C_Ninh_Binh_Province%2C_Vietnam%2C_20240202_1446_5308.jpg/1280px-Tour_boats_at_Trang_An_Landscape_Complex%2C_Ninh_Binh_Province%2C_Vietnam%2C_20240202_1446_5308.jpg" alt="Rowing boats and guides at Trang An, Ninh Binh" width="336" height="170">
+<h3>Ninh Binh</h3>
+<p><b>From Hanoi:</b> ~95 km · 1.5–2 h</p>
+<p><b>Weather:</b> like Hanoi, cool and dry</p>
+<p class="credit">Photo: Jakub Hałun, CC BY 4.0</p>
+</div>
+<div class="place">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hoi_An%2C_Part_I_-_HoiAn10227.jpg/1280px-Hoi_An%2C_Part_I_-_HoiAn10227.jpg" alt="Colourful boats moored in front of yellow shophouses in Hoi An Old Town" width="336" height="170">
+<h3>Hoi An</h3>
+<p><b>From Hanoi:</b> 1h20 flight + 30–40 min drive</p>
+<p><b>Weather:</b> mild, ~22–24°C, some rain</p>
+<p class="credit">Photo: lumoplank, CC0</p>
+</div>
+<div class="place">
+<svg width="336" height="170" viewBox="0 0 336 170" aria-label="Drawing of a mountain with a cable car and a coaster track">
+<rect width="336" height="170" fill="#2E5A50"/>
+<path d="M 0 170 L 120 40 L 200 110 L 250 70 L 336 150 L 336 170 Z" fill="#1E3A34"/>
+<line x1="10" y1="150" x2="125" y2="45" stroke="#F6F1E7" stroke-width="2"/>
+<rect x="60" y="88" width="20" height="14" rx="3" fill="#E0A94A"/>
+<path d="M 120 50 C 150 80, 110 100, 160 120 S 200 150, 260 160" fill="none" stroke="#C8553D" stroke-width="5"/>
+<circle cx="170" cy="125" r="7" fill="#E0A94A"/>
+</svg>
+<h3>Ba Na Hills</h3>
+<p><b>From Hoi An:</b> 45–55 km · 75–90 min</p>
+<p><b>Weather:</b> cooler and often misty on top</p>
+<p class="credit">Drawing, not a photo</p>
+</div>
+</div>
+<aside>Photos from Wikimedia Commons; links on the Sources slide.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="do-hanoi" class="split">
+<img class="sideimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Th%C3%AA_H%C3%BAc_Bridge_to_Ng%E1%BB%8Dc_S%C6%A1n_Temple_10-03-2025.jpg/1280px-Th%C3%AA_H%C3%BAc_Bridge_to_Ng%E1%BB%8Dc_S%C6%A1n_Temple_10-03-2025.jpg" alt="The red Huc Bridge to Ngoc Son Temple on Hoan Kiem Lake" width="800" height="1080">
+<p class="sidecredit">Photo: JakobHosp, CC BY 4.0</p>
+<div class="splitbody">
+<p class="eyebrow">What to do · Hanoi · 24, 28 &amp; 30 Dec</p>
+<h2>Hanoi</h2>
+<div class="todo">
+<div class="item"><p class="n">01</p><div><h3>Hoan Kiem Lake &amp; Ngoc Son Temple</h3><p>Cross the red bridge to the temple, walk the lake. 1–2 h.</p></div></div>
+<div class="item"><p class="n">02</p><div><h3>Old Quarter on foot</h3><p>Old trade streets, street food, egg coffee. Half a day.</p></div></div>
+<div class="item"><p class="n">03</p><div><h3>Temple of Literature</h3><p>Vietnam’s first university, 11th century. 1–1.5 h.</p></div></div>
+<div class="item"><p class="n">04</p><div><h3>Water puppet show</h3><p>Traditional show by the lake. About 1 h; book ahead.</p></div></div>
+<div class="item"><p class="n">05</p><div><h3>Christmas Eve at St Joseph’s Cathedral</h3><p>Lights and crowds on the 24th, a short walk from the hotel.</p></div></div>
+<div class="item"><p class="n">06</p><div><h3>West Lake sunset &amp; Hang Gai shopping</h3><p>Tran Quoc Pagoda at sunset; silk and lacquer shops.</p></div></div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="do-christmas" class="split">
+<img class="sideimg" src="https://upload.wikimedia.org/wikipedia/commons/9/99/%27Christmas_%26_New_Year_shopping_in_%27Hang_Ma_Street%27..JPG" alt="A Christmas decoration shop on Hang Ma Street, Hanoi" width="800" height="1080">
+<p class="sidecredit">Photo: Rudolph.A.Furtado, CC0</p>
+<div class="splitbody">
+<p class="eyebrow">Christmas Eve in Hanoi · Thu 24 Dec</p>
+<h2>Christmas markets &amp; lights</h2>
+<div class="todo">
+<div class="item"><p class="n">01</p><div><h3>Hang Ma Street Christmas market</h3><p>Old Quarter street packed with Christmas stalls; open very late on Christmas Eve.</p></div></div>
+<div class="item"><p class="n">02</p><div><h3>St Joseph’s Cathedral</h3><p>Lit up for Christmas Eve, with big crowds and midnight mass.</p></div></div>
+<div class="item"><p class="n">03</p><div><h3>Hang Ruoi &amp; Hang Luoc</h3><p>Neighbouring streets with more decorations and gifts.</p></div></div>
+<div class="item"><p class="n">04</p><div><h3>Hoan Kiem Lake walking streets</h3><p>Lights, music and street food around the lake.</p></div></div>
+<div class="item"><p class="n">05</p><div><h3>Christmas Day in Hoi An</h3><p>Fly down on the 25th; Christmas dinner in Hoi An.</p></div></div>
+</div>
+<p class="tip">The European-style Christmas markets in Hanoi usually run on weekends earlier in December, before you land. Check Hanoi Events for 2026 dates.</p>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="do-hoian" class="split">
+<img class="sideimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hoi_An%2C_Part_I_-_HoiAn10227.jpg/1280px-Hoi_An%2C_Part_I_-_HoiAn10227.jpg" alt="Colourful boats moored in front of yellow shophouses in Hoi An Old Town" width="800" height="1080">
+<p class="sidecredit">Photo: lumoplank, CC0</p>
+<div class="splitbody">
+<p class="eyebrow">What to do · Hoi An · 25–28 Dec</p>
+<h2>Hoi An</h2>
+<div class="todo">
+<div class="item"><p class="n">01</p><div><h3>Old Town on foot</h3><p>Yellow merchant houses and the Japanese Covered Bridge. Half a day.</p></div></div>
+<div class="item"><p class="n">02</p><div><h3>Lantern boat at dusk</h3><p>Float a paper lantern on the Thu Bon River. 30 min.</p></div></div>
+<div class="item"><p class="n">03</p><div><h3>Basket boat ride</h3><p>Round bamboo boats in the Cam Thanh coconut forest. 1–2 h.</p></div></div>
+<div class="item"><p class="n">04</p><div><h3>Tailor-made clothes</h3><p>Order on day one, collect the next day.</p></div></div>
+<div class="item"><p class="n">05</p><div><h3>Resort time at the Anantara</h3><p>Riverside pool and spa, a short walk from the Old Town.</p></div></div>
+</div>
+<p class="tip">Late December can still bring showers here: pack a light rain jacket.</p>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="do-danang" class="dark">
+<p class="eyebrow">On the way to the airport · Mon 28 Dec</p>
+<h2>Ba Na Hills mountain coaster</h2>
+<div class="cards">
+<div class="card">
+<p class="tag">How far</p>
+<h3>Ba Na Hills · Alpine Coaster</h3>
+<p class="big">45–55 km from Hoi An · 25–30 km to the airport</p>
+<p>The coaster is at the top, in Fantasy Park. Ride the ~20 min cable car up first. Two-seat sled on rails; you control the speed.</p>
+<p class="alt">Closes in bad weather: check the forecast the night before.</p>
+</div>
+<div class="card">
+<p class="tag">The day</p>
+<h3>Coaster first, then slow down</h3>
+<p><b>7:00</b> leave the resort · <b>8:00</b> cable car up · coaster first, before the queues · <b>late morning</b> Golden Bridge &amp; French Village · <b>lunch</b> at the top · <b>mid-afternoon</b> ~30 km to Da Nang airport for an early-evening flight to Hanoi.</p>
+<p class="alt">Book the earliest coaster slot online.</p>
+</div>
+</div>
+<aside>Monday is quieter than the weekend. Bags stay in the car all day. If the 28th looks bad, do Ba Na Hills on Sun 27 as a day trip instead.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="do-ninhbinh" class="split">
+<img class="sideimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Tour_boats_at_Trang_An_Landscape_Complex%2C_Ninh_Binh_Province%2C_Vietnam%2C_20240202_1446_5308.jpg/1280px-Tour_boats_at_Trang_An_Landscape_Complex%2C_Ninh_Binh_Province%2C_Vietnam%2C_20240202_1446_5308.jpg" alt="Rowing boats and guides at Trang An, Ninh Binh" width="800" height="1080">
+<p class="sidecredit">Photo: Jakub Hałun, CC BY 4.0</p>
+<div class="splitbody">
+<p class="eyebrow">What to do · Ninh Binh · day trip, Wed 30 Dec</p>
+<h2>Ninh Binh</h2>
+<div class="todo">
+<div class="item"><p class="n">01</p><div><h3>Trang An boat ride</h3><p>Rowed through river caves and karsts. 2–3 h, the highlight.</p></div></div>
+<div class="item"><p class="n">02</p><div><h3>Mua Cave viewpoint</h3><p>About 500 steps to the best view. 1 h, optional.</p></div></div>
+<div class="item"><p class="n">03</p><div><h3>Bai Dinh Pagoda</h3><p>Huge Buddhist complex, easy walking. 1–1.5 h.</p></div></div>
+<div class="item"><p class="n">04</p><div><h3>Hoa Lu ancient capital</h3><p>Temples of the 10th-century capital. 45 min.</p></div></div>
+<div class="item"><p class="n">05</p><div><h3>Local lunch</h3><p>Try crispy rice, the local speciality.</p></div></div>
+</div>
+<p class="tip">Relaxed plan: leave Hanoi 8:00, Trang An boat, long lunch, then Bai Dinh or straight back. Back in Hanoi by about 17:00.</p>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="hotels" class="dark">
+<p class="eyebrow">Where we stay · value with a touch of luxury</p>
+<h2>Two friendly 5-star hotels</h2>
+<div class="cards">
+<div class="card">
+<p class="tag">Hanoi · 24–25 &amp; 28–31 Dec</p>
+<h3>Hotel de l’Opera MGallery</h3>
+<p>5-star by the Opera House, 3 minutes’ walk from the Old Quarter. Indoor pool; guests praise the friendly staff and breakfast. Same hotel both stays.</p>
+<p class="alt">Two connecting rooms</p>
+</div>
+<div class="card">
+<p class="tag">Hoi An · 25–28 Dec</p>
+<h3>Anantara Hoi An Resort</h3>
+<p>5-star riverside resort, a short stroll from the Old Town. Guests say they’re treated like family; breakfast is a highlight. Temperature-controlled pool.</p>
+<p class="alt">Two rooms or a River Suite + room</p>
+</div>
+</div>
+<aside>Both cost far less than Capella, the Metropole or Four Seasons. Christmas week is peak season: compare actual 24–31 Dec prices on Booking.com and the hotels’ own sites.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="hanoi">
+<p class="eyebrow">Days 1–2 · Hanoi → Hoi An</p>
+<h2>Christmas Eve, then the river</h2>
+<div class="days">
+<div class="day">
+<div class="when"><h3>Thu 24</h3><p>Arrive 18:10</p></div>
+<div class="what"><p><b>18:10</b> land · <b>~19:10</b> out of the airport · <b>~20:00</b> Hotel de l’Opera · <b>~20:30</b> checked in · <b>21:30</b> leave after a 1-hour buffer · <b>~21:55</b> Hang Ma Street (20–25 min walk), then the cathedral · <b>~23:00</b> back.</p><p class="stay">Hotel de l’Opera MGallery · night 1 · walk, don’t drive, in the Old Quarter</p></div>
+</div>
+<div class="day">
+<div class="when"><h3>Fri 25</h3><p>Christmas Day</p></div>
+<div class="what"><p>Slow breakfast, late-morning flight to Da Nang (~1h20), about 40 min to Anantara Hoi An. Afternoon by the pool, Christmas dinner at the hotel or in the Old Town.</p><p class="stay">Anantara Hoi An · night 2</p></div>
+</div>
+</div>
+<aside>Times are estimates: Christmas Eve traffic near the Old Quarter is heavy. Hang Ma shops stay open late on Christmas Eve. Grab a quick dinner at the hotel or a street-food stall on the way.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="hoian">
+<p class="eyebrow">Days 3–5 · Hoi An &amp; Ba Na Hills</p>
+<h2>Two slow days, then the coaster</h2>
+<div class="days">
+<div class="day">
+<div class="when"><h3>Sat 26</h3><p>Old Town</p></div>
+<div class="what"><p>Lazy morning at the resort. Late afternoon, walk into Hoi An Old Town: the Japanese Covered Bridge, tailors, then a lantern boat on the river at dusk.</p><p class="stay">Anantara Hoi An · night 3</p></div>
+</div>
+<div class="day">
+<div class="when"><h3>Sun 27</h3><p>Resort day</p></div>
+<div class="what"><p>Nothing planned: pool, spa, a stroll to the night market in the evening. Optional basket boats in the Cam Thanh coconut forest.</p><p class="stay">Anantara Hoi An · night 4</p></div>
+</div>
+<div class="day">
+<div class="when"><h3>Mon 28</h3><p>Ba Na Hills → Hanoi</p></div>
+<div class="what"><p>Check out, leave 7:00 with the bags in the car. Coaster first, Golden Bridge, lunch at the top. Mid-afternoon drive ~30 km to Da Nang airport, early-evening flight to Hanoi.</p><p class="stay">Hotel de l’Opera · night 5</p></div>
+</div>
+</div>
+<aside>Ba Na Hills is only 25–30 km from Da Nang airport, so it fits on the way out. If the 28th looks foggy or rainy, do Ba Na Hills on the 27th instead.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="finale">
+<p class="eyebrow">Days 6–8 · Hanoi &amp; Ninh Binh</p>
+<h2>A slow Hanoi day, Ninh Binh, then home</h2>
+<div class="days">
+<div class="day">
+<div class="when"><h3>Tue 29</h3><p>Slow Hanoi day</p></div>
+<div class="what"><p>Late breakfast, Temple of Literature, Old Quarter and egg coffee, water puppet show in the evening.</p><p class="stay">Hotel de l’Opera · night 6</p></div>
+</div>
+<div class="day">
+<div class="when"><h3>Wed 30</h3><p>Ninh Binh</p></div>
+<div class="what"><p>Leave 8:00, ~1.5–2 h south. Trang An boat ride, long lunch, back by about 17:00. Farewell dinner near the hotel, pack, early night.</p><p class="stay">Hotel de l’Opera · night 7 · ask for breakfast boxes</p></div>
+</div>
+<div class="day">
+<div class="when"><h3>Thu 31</h3><p>Fly 08:15</p></div>
+<div class="what"><p>Leave about 05:30 for Noi Bai, Terminal 2. EY 433 lands Abu Dhabi 12:40.</p></div>
+</div>
+</div>
+<aside>Pack on the morning of the 30th before Ninh Binh, so the evening stays relaxed before the early start.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="weather" class="dark">
+<p class="eyebrow">Weather &amp; packing</p>
+<h2>Cool, dry and often grey</h2>
+<div class="stats">
+<div class="stat"><p class="n">~20°C</p><p>Hanoi daytime high in December</p></div>
+<div class="stat"><p class="n">~23°C</p><p>Hoi An: milder, some showers</p></div>
+<div class="stat"><p class="n">~14°C</p><p>Hanoi nights; cooler up on Ba Na Hills</p></div>
+</div>
+<div class="pack">
+<div><h3>City</h3><p>Layers: long sleeves, a light sweater or hoodie, a jacket for evenings.</p></div>
+<div><h3>Ba Na Hills</h3><p>A warm layer for the mountain top and the cable car.</p></div>
+<div><h3>Hoi An</h3><p>Light clothes, a rain jacket and swimwear for the pool.</p></div>
+</div>
+<aside>Hanoi ~20°C days / ~14°C nights; Hoi An milder with some showers. Ba Na Hills can close the coaster in bad weather: keep that day flexible.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="booking">
+<p class="eyebrow">Next steps</p>
+<h2>What to book, in order</h2>
+<div class="steps">
+<div class="step"><p class="num">1</p><p><b>Domestic flights:</b> Hanoi → Da Nang Fri 25 (late morning), Da Nang → Hanoi Mon 28 (early evening, around 17:00–18:00). Vietnam Airlines or VietJet.</p></div>
+<div class="step"><p class="num">2</p><p><b>Anantara Hoi An, 25–28 Dec:</b> two rooms or a suite plus a room, plus airport transfers.</p></div>
+<div class="step"><p class="num">3</p><p><b>Hotel de l’Opera MGallery, Hanoi:</b> 24–25 Dec and 28–31 Dec, two connecting rooms.</p></div>
+<div class="step"><p class="num">4</p><p><b>Ba Na Hills tickets for Mon 28 (free cancellation):</b> cable car + the earliest Alpine Coaster slot, and a car for the day, resort → Ba Na → airport.</p></div>
+<div class="step"><p class="num">5</p><p><b>Car and driver</b> for Ninh Binh on the 30th and the airport runs; check Vietnam e-visas for all four.</p></div>
+</div>
+<aside>Book refundable rates where possible. Prices weren’t checked here, so compare on Booking.com and the hotels’ own sites.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="stage"><section id="sources">
+<p class="eyebrow">Sources</p>
+<h2>Where the facts come from</h2>
+<div class="srcgrid">
+<div>
+<h3>Hotels</h3>
+<p>Hotel de l’Opera MGallery, ~54% below average 5-star · <a href="https://hotelscombined.com/Hotel/Hotel_de_lOpera_Hanoi_MGallery.htm">HotelsCombined</a></p>
+<p>Anantara Hoi An, by the Old Town · <a href="https://www.tripadvisor.com/Hotel_Review-d561925">Tripadvisor</a></p>
+<h3 class="gap">Weather</h3>
+<p>Hanoi in December · <a href="https://localvietnam.com/what-to-expect/hanoi-in-december">Local Vietnam</a></p>
+<p>Central coast in December · <a href="https://vinpearl.com/en/vietnam-temperature-in-december">Vinpearl</a>, <a href="https://www.vietnamtourism.com/en/best-resorts-in-vietnam-where-to-stay-by-beach-island">Vietnam Tourism</a></p>
+</div>
+<div>
+<h3>Distances</h3>
+<p>Hanoi–Ninh Binh ~95 km · <a href="https://blog.vexere.com/?p=114197">Vexere</a></p>
+<p>Hoi An–Ba Na Hills 45–55 km · <a href="https://www.vietnamtourism.com/en/ba-na-hills-from-da-nang-distance-transport-and-travel-time">Vietnam Tourism</a></p>
+<p>Hanoi–Da Nang flight ~1h22 · <a href="https://www.trip.com/hot/hanoi-to-da-nang-flight-time">Trip.com</a></p>
+<h3 class="gap">Activities</h3>
+<p>Hang Ma Street Christmas shops · <a href="https://vietnamnet.vn//en/entertainment-sports/early-christmas-atmosphere-on-hanoi-streets-694820.html">VietNamNet</a></p>
+<p>Ba Na Hills Alpine Coaster · <a href="https://www.aaa.com/tripcanvas/thing-to-do/sun-world-ba-na-hills-alpine-coaster-experience-266847P235">AAA</a>, <a href="https://rcdb.com/21834.htm">RCDB</a></p>
+<p>Places idea list · <a href="https://www.youtube.com/watch?v=vS5sTGK3mWc">Asia Pioneer Travel</a></p>
+</div>
+</div>
+<p class="note">Photos (Wikimedia Commons): JakobHosp CC BY 4.0 · Jakub Hałun CC BY 4.0 · lumoplank CC0 · Rudolph.A.Furtado CC0. Checked 4 Dec 2026; confirm hours and prices before booking.</p>
+</section>
+</div></div>
+<script>
+function fit(){document.querySelectorAll('.frame').forEach(f=>{f.firstElementChild.style.transform='scale('+(f.clientWidth/1920)+')'})}
+addEventListener('resize',fit);addEventListener('load',fit);fit();
+</script></body></html>
